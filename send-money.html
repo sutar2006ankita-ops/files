@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PayFlow – Send Money</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-layout">
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">💸</div>
+      <span class="logo-text">PayFlow</span>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html" class="nav-item"><span class="icon">🏠</span> Dashboard</a>
+        <a href="payment-method.html" class="nav-item"><span class="icon">⚡</span> Payment Methods</a>
+        <a href="history.html" class="nav-item"><span class="icon">🕒</span> History</a>
+        <a href="balance.html" class="nav-item"><span class="icon">💰</span> Balance</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Transfer</div>
+        <a href="add-money.html" class="nav-item"><span class="icon">➕</span> Add Money</a>
+        <a href="send-money.html" class="nav-item active"><span class="icon">📤</span> Send Money</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Support</div>
+        <a href="contact.html" class="nav-item"><span class="icon">💬</span> Contact</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Account</div>
+        <a href="pro-account.html" class="nav-item"><span class="icon">👤</span> My Account</a>
+      </div>
+    </nav>
+    <div class="sidebar-user">
+      <div class="user-avatar">U</div>
+      <div class="user-info">
+        <div class="user-name">User</div>
+        <div class="user-role">Pro Account</div>
+      </div>
+      <a href="login.html"><button class="logout-btn" title="Logout">⏻</button></a>
+    </div>
+  </aside>
+
+  <main class="main-content animate">
+    <div class="header">
+      <div>
+        <div class="header-title">Send Money</div>
+        <div class="header-sub">Transfer funds instantly</div>
+      </div>
+    </div>
+    <div class="page-body">
+      <div class="form-grid">
+        <!-- Form -->
+        <div class="form-card">
+          <div class="page-header" style="margin-bottom:20px;">
+            <h1>Send Money 📤</h1>
+            <p>Transfer money to anyone, anywhere, instantly.</p>
+          </div>
+
+          <!-- Recent Contacts -->
+          <div class="section-title">Recent Contacts</div>
+          <div class="contact-chips" style="margin-bottom:20px;">
+            <div class="chip chip-purple">
+              <div class="chip-avatar" style="background:linear-gradient(135deg,#7c6aff,#5b45ff);color:white;">P</div>
+              Priya
+            </div>
+            <div class="chip chip-pink">
+              <div class="chip-avatar" style="background:linear-gradient(135deg,#ff6a9e,#fb7185);color:white;">A</div>
+              Amit
+            </div>
+            <div class="chip chip-teal">
+              <div class="chip-avatar" style="background:linear-gradient(135deg,#6affda,#2dd4bf);color:#0a0a0f;">S</div>
+              Sneha
+            </div>
+            <div class="chip chip-gold">
+              <div class="chip-avatar" style="background:linear-gradient(135deg,#f59e0b,#d97706);color:white;">V</div>
+              Vivek
+            </div>
+          </div>
+
+          <div class="field">
+            <label>To (UPI / Phone / Account Number)</label>
+            <input type="text" placeholder="name@upi  ·  +91 9876543210  ·  Account No.">
+          </div>
+
+          <div class="field">
+            <label>Note (Optional)</label>
+            <input type="text" placeholder="What's this payment for?">
+          </div>
+
+          <div class="field">
+            <label>Amount</label>
+            <div class="amount-field">
+              <span class="currency-prefix">₹</span>
+              <input type="number" placeholder="0" min="1">
+            </div>
+          </div>
+
+          <div class="section-title">Quick Amounts</div>
+          <div class="quick-amounts" style="margin-bottom:24px;">
+            <button class="quick-amount-btn">₹100</button>
+            <button class="quick-amount-btn">₹500</button>
+            <button class="quick-amount-btn">₹1,000</button>
+            <button class="quick-amount-btn">₹5,000</button>
+          </div>
+
+          <a href="history.html">
+            <button class="btn btn-pink btn-full" style="padding:14px; font-size:15px;">
+              Send Money Now 🚀
+            </button>
+          </a>
+        </div>
+
+        <!-- Sidebar Info -->
+        <div style="display:flex; flex-direction:column; gap:16px;">
+          <div class="balance-card">
+            <div class="balance-label">Available to Send</div>
+            <div class="balance-amount">₹48,250</div>
+            <div class="balance-bank">HDFC Bank •••• 4821</div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Transfer Info</div>
+            <div style="display:flex;flex-direction:column;gap:10px;font-size:12px;">
+              <div style="display:flex;align-items:center;gap:8px;color:var(--muted);">
+                <span style="color:var(--success);">⚡</span> <span><strong style="color:var(--text);">Instant</strong> transfers via UPI</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;color:var(--muted);">
+                <span style="color:var(--success);">🔒</span> <span><strong style="color:var(--text);">Zero</strong> transaction fees</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;color:var(--muted);">
+                <span style="color:var(--success);">✓</span> <span><strong style="color:var(--text);">₹1L</strong> daily limit (Pro Account)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Recent Sent</div>
+            <div class="tx-list">
+              <div class="tx-item" style="padding:8px 0;">
+                <div class="tx-icon bg-purple" style="width:32px;height:32px;font-size:14px;border-radius:8px;">P</div>
+                <div class="tx-info">
+                  <div class="tx-name" style="font-size:12px;">Priya Patel</div>
+                  <div style="font-size:10px;color:var(--muted);">2 days ago</div>
+                </div>
+                <div class="tx-amount debit" style="font-size:12px;">-₹2,500</div>
+              </div>
+              <div class="tx-item" style="padding:8px 0;">
+                <div class="tx-icon bg-pink" style="width:32px;height:32px;font-size:14px;border-radius:8px;">A</div>
+                <div class="tx-info">
+                  <div class="tx-name" style="font-size:12px;">Amit Kumar</div>
+                  <div style="font-size:10px;color:var(--muted);">5 days ago</div>
+                </div>
+                <div class="tx-amount debit" style="font-size:12px;">-₹800</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">© 2026 PayFlow Technologies Pvt. Ltd. · Mumbai, India</div>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PayFlow – Transaction History</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-layout">
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">💸</div>
+      <span class="logo-text">PayFlow</span>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html" class="nav-item"><span class="icon">🏠</span> Dashboard</a>
+        <a href="payment-method.html" class="nav-item"><span class="icon">⚡</span> Payment Methods</a>
+        <a href="history.html" class="nav-item active"><span class="icon">🕒</span> History</a>
+        <a href="balance.html" class="nav-item"><span class="icon">💰</span> Balance</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Transfer</div>
+        <a href="add-money.html" class="nav-item"><span class="icon">➕</span> Add Money</a>
+        <a href="send-money.html" class="nav-item"><span class="icon">📤</span> Send Money</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Support</div>
+        <a href="contact.html" class="nav-item"><span class="icon">💬</span> Contact</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Account</div>
+        <a href="pro-account.html" class="nav-item"><span class="icon">👤</span> My Account</a>
+      </div>
+    </nav>
+    <div class="sidebar-user">
+      <div class="user-avatar">U</div>
+      <div class="user-info">
+        <div class="user-name">User</div>
+        <div class="user-role">Pro Account</div>
+      </div>
+      <a href="login.html"><button class="logout-btn" title="Logout">⏻</button></a>
+    </div>
+  </aside>
+
+  <main class="main-content animate">
+    <div class="header">
+      <div>
+        <div class="header-title">Transaction History</div>
+        <div class="header-sub">All your payments in one place</div>
+      </div>
+      <button class="btn btn-outline btn-sm">⬇ Export</button>
+    </div>
+    <div class="page-body">
+      <div class="page-header">
+        <h1>History 🕒</h1>
+        <p>View and filter all your past transactions.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Credit</button>
+        <button class="filter-btn">Debit</button>
+        <button class="filter-btn">UPI</button>
+        <button class="filter-btn">Card</button>
+        <button class="filter-btn">Net Banking</button>
+        <button class="filter-btn">This Week</button>
+        <button class="filter-btn">This Month</button>
+      </div>
+
+      <!-- Today -->
+      <div class="card" style="margin-bottom:14px;">
+        <div class="section-title">Today – March 22, 2026</div>
+        <div class="tx-list">
+          <div class="tx-item">
+            <div class="tx-icon bg-green">📥</div>
+            <div class="tx-info">
+              <div class="tx-name">Received from Priya Patel</div>
+              <div class="tx-meta">10:32 AM <span class="tag tag-upi">UPI</span></div>
+            </div>
+            <div class="tx-right">
+              <div class="tx-amount credit">+₹5,000</div>
+              <div class="tx-status success">✓ Success</div>
+            </div>
+          </div>
+          <div class="tx-item">
+            <div class="tx-icon bg-pink">🛒</div>
+            <div class="tx-info">
+              <div class="tx-name">Amazon Shopping</div>
+              <div class="tx-meta">9:15 AM <span class="tag tag-upi">UPI</span></div>
+            </div>
+            <div class="tx-right">
+              <div class="tx-amount debit">-₹1,299</div>
+              <div class="tx-status success">✓ Success</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Yesterday -->
+      <div class="card" style="margin-bottom:14px;">
+        <div class="section-title">Yesterday – March 21, 2026</div>
+        <div class="tx-list">
+          <div class="tx-item">
+            <div class="tx-icon bg-blue">⚡</div>
+            <div class="tx-info">
+              <div class="tx-name">Electricity Bill MSEB</div>
+              <div class="tx-meta">6:00 PM <span class="tag tag-net">Net Banking</span></div>
+            </div>
+            <div class="tx-right">
+              <div class="tx-amount debit">-₹840</div>
+              <div class="tx-status pending">⏳ Pending</div>
+            </div>
+          </div>
+          <div class="tx-item">
+            <div class="tx-icon bg-gold">🍕</div>
+            <div class="tx-info">
+              <div class="tx-name">Zomato Food Order</div>
+              <div class="tx-meta">1:20 PM <span class="tag tag-card">Card</span></div>
+            </div>
+            <div class="tx-right">
+              <div class="tx-amount debit">-₹340</div>
+              <div class="tx-status success">✓ Success</div>
+            </div>
+          </div>
+          <div class="tx-item">
+            <div class="tx-icon bg-purple">📱</div>
+            <div class="tx-info">
+              <div class="tx-name">Mobile Recharge – Jio</div>
+              <div class="tx-meta">11:05 AM <span class="tag tag-upi">UPI</span></div>
+            </div>
+            <div class="tx-right">
+              <div class="tx-amount debit">-₹299</div>
+              <div class="tx-status success">✓ Success</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- March 20 -->
+      <div class="card">
+        <div class="section-title">March 20, 2026</div>
+        <div class="tx-list">
+          <div class="tx-item">
+            <div class="tx-icon bg-green">💼</div>
+            <div class="tx-info">
+              <div class="tx-name">Salary – TechCorp Pvt. Ltd.</div>
+              <div class="tx-meta">8:00 AM <span class="tag tag-net">Net Banking</span></div>
+            </div>
+            <div class="tx-right">
+              <div class="tx-amount credit">+₹50,000</div>
+              <div class="tx-status success">✓ Success</div>
+            </div>
+          </div>
+          <div class="tx-item">
+            <div class="tx-icon bg-teal">🏠</div>
+            <div class="tx-info">
+              <div class="tx-name">House Rent – March</div>
+              <div class="tx-meta">9:30 AM <span class="tag tag-upi">UPI</span></div>
+            </div>
+            <div class="tx-right">
+              <div class="tx-amount debit">-₹12,000</div>
+              <div class="tx-status success">✓ Success</div>
+            </div>
+          </div>
+          <div class="tx-item">
+            <div class="tx-icon bg-pink">☕</div>
+            <div class="tx-info">
+              <div class="tx-name">Starbucks Coffee</div>
+              <div class="tx-meta">4:45 PM <span class="tag tag-card">Card</span></div>
+            </div>
+            <div class="tx-right">
+              <div class="tx-amount debit">-₹380</div>
+              <div class="tx-status success">✓ Success</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">© 2026 PayFlow Technologies Pvt. Ltd. · Mumbai, India</div>
+  </main>
+</div>
+</body>
+</html>

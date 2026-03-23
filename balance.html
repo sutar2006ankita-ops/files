@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PayFlow – Balance</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-layout">
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">💸</div>
+      <span class="logo-text">PayFlow</span>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html" class="nav-item"><span class="icon">🏠</span> Dashboard</a>
+        <a href="payment-method.html" class="nav-item"><span class="icon">⚡</span> Payment Methods</a>
+        <a href="history.html" class="nav-item"><span class="icon">🕒</span> History</a>
+        <a href="balance.html" class="nav-item active"><span class="icon">💰</span> Balance</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Transfer</div>
+        <a href="add-money.html" class="nav-item"><span class="icon">➕</span> Add Money</a>
+        <a href="send-money.html" class="nav-item"><span class="icon">📤</span> Send Money</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Support</div>
+        <a href="contact.html" class="nav-item"><span class="icon">💬</span> Contact</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Account</div>
+        <a href="pro-account.html" class="nav-item"><span class="icon">👤</span> My Account</a>
+      </div>
+    </nav>
+    <div class="sidebar-user">
+      <div class="user-avatar">U</div>
+      <div class="user-info">
+        <div class="user-name">User</div>
+        <div class="user-role">Pro Account</div>
+      </div>
+      <a href="login.html"><button class="logout-btn" title="Logout">⏻</button></a>
+    </div>
+  </aside>
+
+  <main class="main-content animate">
+    <div class="header">
+      <div>
+        <div class="header-title">Balance</div>
+        <div class="header-sub">Your account overview</div>
+      </div>
+    </div>
+    <div class="page-body">
+      <!-- Hero Balance -->
+      <div class="hero-balance">
+        <div class="hero-balance-label">Total Available Balance</div>
+        <div class="hero-balance-amount">₹48,250.00</div>
+        <div class="hero-balance-sub">Across 3 linked accounts · Updated just now</div>
+        <div class="hero-balance-actions">
+          <a href="add-money.html"><button class="btn btn-primary">+ Add Money</button></a>
+          <a href="send-money.html"><button class="btn btn-outline">Send Money →</button></a>
+        </div>
+      </div>
+
+      <!-- Linked Accounts -->
+      <div class="card-title" style="margin-bottom:14px;">Linked Accounts</div>
+      <div class="accounts-grid" style="margin-bottom:24px;">
+        <div class="account-card">
+          <div class="account-card-icon">💳</div>
+          <div class="account-card-bank">HDFC Bank</div>
+          <div class="account-card-name">Savings Account</div>
+          <div class="account-card-number">•••• •••• 4821</div>
+          <div class="account-card-balance account-balance-purple">₹38,250</div>
+        </div>
+        <div class="account-card">
+          <div class="account-card-icon">💳</div>
+          <div class="account-card-bank">SBI Bank</div>
+          <div class="account-card-name">Savings Account</div>
+          <div class="account-card-number">•••• •••• 7634</div>
+          <div class="account-card-balance account-balance-pink">₹7,500</div>
+        </div>
+        <div class="account-card">
+          <div class="account-card-icon">👛</div>
+          <div class="account-card-bank">Digital Wallet</div>
+          <div class="account-card-name">PayFlow Wallet</div>
+          <div class="account-card-number">rahul@payflow</div>
+          <div class="account-card-balance account-balance-teal">₹2,500</div>
+        </div>
+        <div class="account-card add-account">
+          <div style="font-size:24px;">➕</div>
+          <div style="font-size:13px; font-weight:700;">Add Account</div>
+          <div style="font-size:11px;">Link a bank account</div>
+        </div>
+      </div>
+
+      <!-- Monthly Summary -->
+      <div class="card-title" style="margin-bottom:14px;">March 2026 Summary</div>
+      <div class="stats-grid">
+        <div class="stat-card stat-card-income">
+          <div class="stat-icon">📈</div>
+          <div class="stat-label">Total Income</div>
+          <div class="stat-value">₹50,000</div>
+          <div class="stat-meta">↑ March · Salary + Transfers</div>
+        </div>
+        <div class="stat-card stat-card-expense">
+          <div class="stat-icon">📉</div>
+          <div class="stat-label">Total Expenses</div>
+          <div class="stat-value">₹8,430</div>
+          <div class="stat-meta">↓ March · All categories</div>
+        </div>
+        <div class="stat-card stat-card-savings">
+          <div class="stat-icon">💰</div>
+          <div class="stat-label">Net Savings</div>
+          <div class="stat-value">₹41,570</div>
+          <div class="stat-meta">↑ Great job this month!</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">© 2026 PayFlow Technologies Pvt. Ltd. · Mumbai, India</div>
+  </main>
+</div>
+</body>
+</html>

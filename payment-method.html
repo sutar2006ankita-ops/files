@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PayFlow – Payment Methods</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-layout">
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">💸</div>
+      <span class="logo-text">PayFlow</span>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html" class="nav-item"><span class="icon">🏠</span> Dashboard</a>
+        <a href="payment-method.html" class="nav-item active"><span class="icon">⚡</span> Payment Methods</a>
+        <a href="history.html" class="nav-item"><span class="icon">🕒</span> History</a>
+        <a href="balance.html" class="nav-item"><span class="icon">💰</span> Balance</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Transfer</div>
+        <a href="add-money.html" class="nav-item"><span class="icon">➕</span> Add Money</a>
+        <a href="send-money.html" class="nav-item"><span class="icon">📤</span> Send Money</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Support</div>
+        <a href="contact.html" class="nav-item"><span class="icon">💬</span> Contact</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Account</div>
+        <a href="pro-account.html" class="nav-item"><span class="icon">👤</span> My Account</a>
+      </div>
+    </nav>
+    <div class="sidebar-user">
+      <div class="user-avatar">U</div>
+      <div class="user-info">
+        <div class="user-name">User</div>
+        <div class="user-role">Pro Account</div>
+      </div>
+      <a href="login.html"><button class="logout-btn" title="Logout">⏻</button></a>
+    </div>
+  </aside>
+
+  <main class="main-content animate">
+    <div class="header">
+      <div>
+        <div class="header-title">Payment Methods</div>
+        <div class="header-sub">Choose how you want to pay</div>
+      </div>
+    </div>
+    <div class="page-body">
+      <div class="page-header">
+        <h1>Payment Methods ⚡</h1>
+        <p>Select a payment method to proceed with your transaction.</p>
+      </div>
+
+      <!-- Popular Methods -->
+      <div class="card-title" style="margin-bottom:14px;">Popular Methods</div>
+      <div class="menu-grid" style="margin-bottom:28px;">
+        <a href="send-money.html">
+          <div class="menu-card">
+            <span class="badge badge-purple">Most Used</span>
+            <div class="menu-card-icon bg-purple">📲</div>
+            <div class="menu-card-title">UPI Payment</div>
+            <div class="menu-card-sub">Instant transfer, no charges</div>
+          </div>
+        </a>
+        <a href="send-money.html">
+          <div class="menu-card">
+            <div class="menu-card-icon bg-pink">💳</div>
+            <div class="menu-card-title">Debit Card</div>
+            <div class="menu-card-sub">Visa, Mastercard, RuPay</div>
+          </div>
+        </a>
+        <a href="send-money.html">
+          <div class="menu-card">
+            <span class="badge badge-teal">New</span>
+            <div class="menu-card-icon bg-teal">🌐</div>
+            <div class="menu-card-title">Net Banking</div>
+            <div class="menu-card-sub">Direct bank transfer</div>
+          </div>
+        </a>
+        <a href="send-money.html">
+          <div class="menu-card">
+            <div class="menu-card-icon bg-gold">💳</div>
+            <div class="menu-card-title">Credit Card</div>
+            <div class="menu-card-sub">Earn rewards on every spend</div>
+          </div>
+        </a>
+        <a href="add-money.html">
+          <div class="menu-card">
+            <div class="menu-card-icon bg-green">👛</div>
+            <div class="menu-card-title">Wallet</div>
+            <div class="menu-card-sub">PayFlow wallet balance</div>
+          </div>
+        </a>
+        <a href="send-money.html">
+          <div class="menu-card">
+            <span class="badge badge-teal">New</span>
+            <div class="menu-card-icon bg-blue">📟</div>
+            <div class="menu-card-title">QR Code</div>
+            <div class="menu-card-sub">Scan & pay instantly</div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Bill Payments -->
+      <div class="card">
+        <div class="card-title">Bill Payments & Recharges</div>
+        <div class="bill-list">
+          <div class="bill-item">
+            <div class="bill-icon bg-purple">📱</div>
+            <span class="bill-name">Mobile Recharge</span>
+            <span class="bill-arrow">›</span>
+          </div>
+          <div class="bill-item">
+            <div class="bill-icon bg-gold">⚡</div>
+            <span class="bill-name">Electricity Bill</span>
+            <span class="bill-arrow">›</span>
+          </div>
+          <div class="bill-item">
+            <div class="bill-icon bg-blue">💧</div>
+            <span class="bill-name">Water Bill</span>
+            <span class="bill-arrow">›</span>
+          </div>
+          <div class="bill-item">
+            <div class="bill-icon bg-pink">📺</div>
+            <span class="bill-name">DTH / Cable TV</span>
+            <span class="bill-arrow">›</span>
+          </div>
+          <div class="bill-item">
+            <div class="bill-icon bg-teal">🌐</div>
+            <span class="bill-name">Broadband / Internet</span>
+            <span class="bill-arrow">›</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">© 2026 PayFlow Technologies Pvt. Ltd. · Mumbai, India</div>
+  </main>
+</div>
+</body>
+</html>

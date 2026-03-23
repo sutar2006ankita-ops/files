@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PayFlow – My Account</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-layout">
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">💸</div>
+      <span class="logo-text">PayFlow</span>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html" class="nav-item"><span class="icon">🏠</span> Dashboard</a>
+        <a href="payment-method.html" class="nav-item"><span class="icon">⚡</span> Payment Methods</a>
+        <a href="history.html" class="nav-item"><span class="icon">🕒</span> History</a>
+        <a href="balance.html" class="nav-item"><span class="icon">💰</span> Balance</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Transfer</div>
+        <a href="add-money.html" class="nav-item"><span class="icon">➕</span> Add Money</a>
+        <a href="send-money.html" class="nav-item"><span class="icon">📤</span> Send Money</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Support</div>
+        <a href="contact.html" class="nav-item"><span class="icon">💬</span> Contact</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Account</div>
+        <a href="pro-account.html" class="nav-item active"><span class="icon">👤</span> My Account</a>
+      </div>
+    </nav>
+    <div class="sidebar-user">
+      <div class="user-avatar">U</div>
+      <div class="user-info">
+        <div class="user-name">User</div>
+        <div class="user-role">Pro Account</div>
+      </div>
+      <a href="login.html"><button class="logout-btn" title="Logout">⏻</button></a>
+    </div>
+  </aside>
+
+  <main class="main-content animate">
+    <div class="header">
+      <div>
+        <div class="header-title">My Account</div>
+        <div class="header-sub">Manage your profile and settings</div>
+      </div>
+    </div>
+    <div class="page-body" style="max-width:680px;">
+      <!-- Profile Card -->
+      <div class="profile-card">
+        <div class="profile-avatar">U</div>
+        <div class="profile-name">User</div>
+        <div style="margin-top:8px;">
+          <span class="profile-role">⭐ Pro Account Member</span>
+        </div>
+      </div>
+
+      <!-- Account Options -->
+      <div class="account-options">
+        <button class="account-option-btn">
+          <span class="opt-icon">👤</span>
+          Edit Profile
+        </button>
+        <button class="account-option-btn">
+          <span class="opt-icon">🔐</span>
+          Change Password
+        </button>
+        <button class="account-option-btn">
+          <span class="opt-icon">🔔</span>
+          Notifications
+        </button>
+        <button class="account-option-btn">
+          <span class="opt-icon">🛡️</span>
+          Security
+        </button>
+        <a href="payment-method.html" style="display:block;">
+          <button class="account-option-btn" style="width:100%;">
+            <span class="opt-icon">💳</span>
+            Payment Methods
+          </button>
+        </a>
+        <a href="login.html" style="display:block;">
+          <button class="account-option-btn danger" style="width:100%;">
+            <span class="opt-icon">🚪</span>
+            Logout
+          </button>
+        </a>
+      </div>
+
+      <!-- Account Information -->
+      <div class="card">
+        <div class="card-title">Account Information</div>
+        <div class="info-row">
+          <span class="info-label">Email</span>
+          <span class="info-value">user@example.com</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Phone</span>
+          <span class="info-value">+91 9876543210</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Member Since</span>
+          <span class="info-value">January 15, 2024</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Account Type</span>
+          <span class="info-value" style="color:var(--accent);">Pro Account</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Account Status</span>
+          <span class="info-value active-badge">✓ Active</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">KYC Status</span>
+          <span class="info-value" style="color:var(--success);">✓ Verified</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer">© 2026 PayFlow Technologies Pvt. Ltd. · Mumbai, India</div>
+  </main>
+</div>
+</body>
+</html>

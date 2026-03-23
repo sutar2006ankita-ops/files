@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PayFlow – Add Money</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-layout">
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">💸</div>
+      <span class="logo-text">PayFlow</span>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html" class="nav-item"><span class="icon">🏠</span> Dashboard</a>
+        <a href="payment-method.html" class="nav-item"><span class="icon">⚡</span> Payment Methods</a>
+        <a href="history.html" class="nav-item"><span class="icon">🕒</span> History</a>
+        <a href="balance.html" class="nav-item"><span class="icon">💰</span> Balance</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Transfer</div>
+        <a href="add-money.html" class="nav-item active"><span class="icon">➕</span> Add Money</a>
+        <a href="send-money.html" class="nav-item"><span class="icon">📤</span> Send Money</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Support</div>
+        <a href="contact.html" class="nav-item"><span class="icon">💬</span> Contact</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Account</div>
+        <a href="pro-account.html" class="nav-item"><span class="icon">👤</span> My Account</a>
+      </div>
+    </nav>
+    <div class="sidebar-user">
+      <div class="user-avatar">U</div>
+      <div class="user-info">
+        <div class="user-name">User</div>
+        <div class="user-role">Pro Account</div>
+      </div>
+      <a href="login.html"><button class="logout-btn" title="Logout">⏻</button></a>
+    </div>
+  </aside>
+
+  <main class="main-content animate">
+    <div class="header">
+      <div>
+        <div class="header-title">Add Money</div>
+        <div class="header-sub">Top up your PayFlow wallet</div>
+      </div>
+    </div>
+    <div class="page-body">
+      <div class="form-grid">
+        <!-- Left: Form -->
+        <div class="form-card">
+          <div class="page-header" style="margin-bottom:20px;">
+            <h1>Add Money ➕</h1>
+            <p>Top up your PayFlow wallet instantly and securely.</p>
+          </div>
+
+          <div class="field">
+            <label>Amount</label>
+            <div class="amount-field">
+              <span class="currency-prefix">₹</span>
+              <input type="number" placeholder="0" min="1">
+            </div>
+          </div>
+
+          <div class="section-title">Quick Amounts</div>
+          <div class="quick-amounts" style="margin-bottom:24px;">
+            <button class="quick-amount-btn">₹500</button>
+            <button class="quick-amount-btn">₹1,000</button>
+            <button class="quick-amount-btn">₹2,000</button>
+            <button class="quick-amount-btn">₹5,000</button>
+            <button class="quick-amount-btn">₹10,000</button>
+          </div>
+
+          <div class="section-title">Payment Source</div>
+          <div class="method-options" style="margin-bottom:20px;">
+            <div class="method-option active">
+              <div class="method-icon">📲</div>
+              <div class="method-label">UPI</div>
+            </div>
+            <div class="method-option">
+              <div class="method-icon">💳</div>
+              <div class="method-label">Debit Card</div>
+            </div>
+            <div class="method-option">
+              <div class="method-icon">🌐</div>
+              <div class="method-label">Net Banking</div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>UPI ID</label>
+            <input type="text" placeholder="yourname@upi">
+          </div>
+
+          <a href="balance.html">
+            <button class="btn btn-primary btn-full" style="padding:14px; font-size:15px;">
+              Add Money Securely 🔒
+            </button>
+          </a>
+        </div>
+
+        <!-- Right: Info -->
+        <div style="display:flex; flex-direction:column; gap:16px;">
+          <div class="balance-card">
+            <div class="balance-label">Current Wallet Balance</div>
+            <div class="balance-amount" style="font-size:40px;">₹2,500</div>
+            <div class="balance-bank">PayFlow Wallet · rahul@payflow</div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Why Add Money?</div>
+            <div style="display:flex;flex-direction:column;gap:14px;">
+              <div style="display:flex;gap:12px;align-items:flex-start;">
+                <div style="font-size:20px;">⚡</div>
+                <div>
+                  <div style="font-size:13px;font-weight:700;margin-bottom:2px;">Instant Payments</div>
+                  <div style="font-size:12px;color:var(--muted);">No OTP required for wallet payments under ₹2,000.</div>
+                </div>
+              </div>
+              <div style="display:flex;gap:12px;align-items:flex-start;">
+                <div style="font-size:20px;">🎁</div>
+                <div>
+                  <div style="font-size:13px;font-weight:700;margin-bottom:2px;">Cashback Offers</div>
+                  <div style="font-size:12px;color:var(--muted);">Earn up to 5% cashback on selected merchants.</div>
+                </div>
+              </div>
+              <div style="display:flex;gap:12px;align-items:flex-start;">
+                <div style="font-size:20px;">🔒</div>
+                <div>
+                  <div style="font-size:13px;font-weight:700;margin-bottom:2px;">Bank-Grade Security</div>
+                  <div style="font-size:12px;color:var(--muted);">256-bit encryption keeps your money safe always.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">© 2026 PayFlow Technologies Pvt. Ltd. · Mumbai, India</div>
+  </main>
+</div>
+</body>
+</html>

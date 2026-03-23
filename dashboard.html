@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PayFlow – Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-layout">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">💸</div>
+      <span class="logo-text">PayFlow</span>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <div class="nav-label">Main</div>
+        <a href="dashboard.html" class="nav-item active"><span class="icon">🏠</span> Dashboard</a>
+        <a href="payment-method.html" class="nav-item"><span class="icon">⚡</span> Payment Methods</a>
+        <a href="history.html" class="nav-item"><span class="icon">🕒</span> History</a>
+        <a href="balance.html" class="nav-item"><span class="icon">💰</span> Balance</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Transfer</div>
+        <a href="add-money.html" class="nav-item"><span class="icon">➕</span> Add Money</a>
+        <a href="send-money.html" class="nav-item"><span class="icon">📤</span> Send Money</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Support</div>
+        <a href="contact.html" class="nav-item"><span class="icon">💬</span> Contact</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-label">Account</div>
+        <a href="pro-account.html" class="nav-item"><span class="icon">👤</span> My Account</a>
+      </div>
+    </nav>
+    <div class="sidebar-user">
+      <div class="user-avatar">U</div>
+      <div class="user-info">
+        <div class="user-name">User</div>
+        <div class="user-role">Pro Account</div>
+      </div>
+      <a href="login.html"><button class="logout-btn" title="Logout">⏻</button></a>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content animate">
+    <div class="header">
+      <div>
+        <div class="header-title">Dashboard</div>
+        <div class="header-sub">Sunday, March 22, 2026</div>
+      </div>
+      <div style="display:flex; gap:8px; align-items:center;">
+        <div style="width:8px;height:8px;border-radius:50%;background:var(--success);"></div>
+        <span style="font-size:12px;color:var(--muted);">All systems operational</span>
+      </div>
+    </div>
+
+    <div class="page-body">
+      <div class="greeting-text">Good morning, User ☀️</div>
+      <p class="greeting-sub">Here's what's happening with your account today.</p>
+
+      <div class="home-grid">
+        <!-- Left column -->
+        <div style="display:flex; flex-direction:column; gap:18px;">
+          <!-- Quick Actions -->
+          <div class="card">
+            <div class="card-title">Quick Actions</div>
+            <div class="quick-actions">
+              <a href="send-money.html">
+                <button class="action-btn">
+                  <div class="action-icon send">📤</div>
+                  <span class="action-label">Send</span>
+                </button>
+              </a>
+              <a href="add-money.html">
+                <button class="action-btn">
+                  <div class="action-icon add">➕</div>
+                  <span class="action-label">Add</span>
+                </button>
+              </a>
+              <a href="history.html">
+                <button class="action-btn">
+                  <div class="action-icon history">🔁</div>
+                  <span class="action-label">History</span>
+                </button>
+              </a>
+              <a href="payment-method.html">
+                <button class="action-btn">
+                  <div class="action-icon pay">⚡</div>
+                  <span class="action-label">Pay</span>
+                </button>
+              </a>
+            </div>
+          </div>
+
+          <!-- Recent Transactions -->
+          <div class="card">
+            <div class="card-title">Recent Transactions</div>
+            <div class="tx-list">
+              <div class="tx-item">
+                <div class="tx-icon bg-green">📥</div>
+                <div class="tx-info">
+                  <div class="tx-name">Received from Priya Patel</div>
+                  <div class="tx-meta">Today, 10:32 AM <span class="tag tag-upi">UPI</span></div>
+                </div>
+                <div class="tx-right">
+                  <div class="tx-amount credit">+₹5,000</div>
+                  <div class="tx-status success">✓ Success</div>
+                </div>
+              </div>
+              <div class="tx-item">
+                <div class="tx-icon bg-pink">🛒</div>
+                <div class="tx-info">
+                  <div class="tx-name">Amazon Shopping</div>
+                  <div class="tx-meta">Today, 9:15 AM <span class="tag tag-upi">UPI</span></div>
+                </div>
+                <div class="tx-right">
+                  <div class="tx-amount debit">-₹1,299</div>
+                  <div class="tx-status success">✓ Success</div>
+                </div>
+              </div>
+              <div class="tx-item">
+                <div class="tx-icon bg-blue">⚡</div>
+                <div class="tx-info">
+                  <div class="tx-name">Electricity Bill MSEB</div>
+                  <div class="tx-meta">Yesterday, 6:00 PM <span class="tag tag-net">Net Banking</span></div>
+                </div>
+                <div class="tx-right">
+                  <div class="tx-amount debit">-₹840</div>
+                  <div class="tx-status pending">⏳ Pending</div>
+                </div>
+              </div>
+              <div class="tx-item">
+                <div class="tx-icon bg-gold">🍕</div>
+                <div class="tx-info">
+                  <div class="tx-name">Zomato Food Order</div>
+                  <div class="tx-meta">Yesterday, 1:20 PM <span class="tag tag-card">Card</span></div>
+                </div>
+                <div class="tx-right">
+                  <div class="tx-amount debit">-₹340</div>
+                  <div class="tx-status success">✓ Success</div>
+                </div>
+              </div>
+            </div>
+            <div style="margin-top:12px;">
+              <a href="history.html">
+                <button class="btn btn-outline btn-sm">View All Transactions →</button>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column -->
+        <div style="display:flex; flex-direction:column; gap:18px;">
+          <!-- Balance Card -->
+          <div class="balance-card">
+            <div class="balance-label">Available Balance</div>
+            <div class="balance-amount">₹48,250</div>
+            <div class="balance-bank">HDFC Bank •••• 4821</div>
+            <div class="balance-actions">
+              <a href="add-money.html"><button class="btn btn-primary btn-sm">+ Add</button></a>
+              <a href="send-money.html"><button class="btn btn-outline btn-sm">Send →</button></a>
+            </div>
+          </div>
+
+          <!-- Monthly Summary -->
+          <div class="card">
+            <div class="card-title">March Summary</div>
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <div style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; background:rgba(124,106,255,0.08); border-radius:10px;">
+                <div>
+                  <div style="font-size:11px; color:var(--muted); font-weight:600; margin-bottom:2px;">Total Income</div>
+                  <div style="font-family:var(--mono); font-size:16px; font-weight:700; color:var(--accent);">₹50,000</div>
+                </div>
+                <span style="font-size:20px;">📈</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; background:rgba(255,106,158,0.08); border-radius:10px;">
+                <div>
+                  <div style="font-size:11px; color:var(--muted); font-weight:600; margin-bottom:2px;">Total Expenses</div>
+                  <div style="font-family:var(--mono); font-size:16px; font-weight:700; color:var(--accent2);">₹8,430</div>
+                </div>
+                <span style="font-size:20px;">📉</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; align-items:center; padding:10px 12px; background:rgba(106,255,218,0.08); border-radius:10px;">
+                <div>
+                  <div style="font-size:11px; color:var(--muted); font-weight:600; margin-bottom:2px;">Net Savings</div>
+                  <div style="font-family:var(--mono); font-size:16px; font-weight:700; color:var(--accent3);">₹41,570</div>
+                </div>
+                <span style="font-size:20px;">💰</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pro tip card -->
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">© 2026 PayFlow Technologies Pvt. Ltd. · Mumbai, India</div>
+  </main>
+</div>
+</body>
+</html>
